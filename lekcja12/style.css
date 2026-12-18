@@ -1,0 +1,53 @@
+/* Styl dla całej strony – wyśrodkowanie gry na ekranie */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+/* Plansza gry – kontener dla przycisku i wyniku */
+#game {
+    position: relative;
+    width: 600px;
+    height: 400px;
+    background-color: #ffffff;
+    border: 3px solid #333;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Zabezpiecza przed wyjściem przycisku poza obszar gry */
+}
+
+/* Wynik – umieszczony estetycznie na górze */
+#score {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-top: 20px;
+    user-select: none;
+}
+
+/* Przycisk – pozycjonowanie absolutne i płynna animacja ucieczki */
+#btn {
+    position: absolute;
+    top: 170px;
+    left: 250px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #ff4757;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    transition: top 0.3s ease, left 0.3s ease; /* Płynny ruch przycisku */
+}
+
+#btn:hover {
+    background-color: #ff6b81;
+}
